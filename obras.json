@@ -1,0 +1,164 @@
+{
+  "site": {
+    "titulo": "Acervo de Pesquisa",
+    "subtitulo": "Literatura Acadêmica & Religiosa",
+    "descricao": "Uma curadoria de obras fundamentais para pesquisadores, estudantes e leitores em busca de conhecimento sólido e reflexão profunda.",
+    "rodape": "Acervo de Pesquisa © 2026 · Todos os direitos reservados"
+  },
+  "obras": [
+    {
+      "id": 1,
+      "categoria": "Literatura Brasileira",
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "ano": 1899,
+      "descricao": "Narrado pelo enigmático Bentinho, o romance explora ciúme, memória e ambiguidade moral numa das mais célebres obras do Realismo brasileiro.",
+      "link_ler": "https://www.dominiopublico.gov.br/pesquisa/DetalheObraForm.do?select_action=&co_obra=1888",
+      "link_comprar": "https://www.amazon.com.br/Dom-Casmurro-Machado-Assis/dp/859431860X/ref=sr_1_4?adgrpid=1151189623612205&dib=eyJ2IjoiMSJ9.hwdDoIY099eRcXPOLR1qKF32BbQ6Z83ztNoz9T_XuOqZ7NeWoA_zATx8PcsB9xbHrl6taPJV5kpHL2XSnEfoAUoevrPgWOmOHto10-Z8QT0X-zJM2KqjBIj__dxjYpfmcVjOOTl4JsMm4dmVmEi16RoQwlumxLGSZ2l4IALBqDLng_fpojUKnNpbDrOibwkABqwOlZjBQIQ1N8zzz2e7rMJ2oVVTzEqH8J-epBxxymO53z7ONt8ek0jeRe4vfUlxIdFiBz1Zt4Xf80hGkf7h1OUDlCXupfmD-6iIo5gp3gw.21r_jUIijkhSTpXCZm1LUErifhxl01egGj5FSWc6IM0&dib_tag=se&hvadid=71949507036730&hvbmt=bb&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=b&hvtargid=kwd-71950047454209%3Aloc-20&hydadcr=5691_13210391&keywords=dom+casmurro+machado+de+assis+principis&mcid=f21c2ec2f90f3748b4c30d6fe06fc595&qid=1778778487&sr=8-4",
+      "destaque": true
+    },
+    {
+      "id": 2,
+      "categoria": "Literatura Brasileira",
+      "titulo": "Vidas Secas",
+      "autor": "Graciliano Ramos",
+      "ano": 1938,
+      "descricao": "A travessia de uma família de retirantes pelo sertão nordestino narrada em prosa seca e precisa, símbolo maior do Regionalismo crítico brasileiro.",
+      "link_ler": "https://archive.org/details/vidassecas0000ramo",
+      "link_comprar": "https://www.amazon.com.br/Vidas-Secas-Edi%C3%A7%C3%A3o-Graciliano-Ramos/dp/6585849280/ref=sr_1_4?adgrpid=1143492751499126&dib=eyJ2IjoiMSJ9.WO1a0ILYjgc3zfmuLhAO2k-amfmgJ0cq5x7esML6Q13LDjbAmbHe91iNcJBFNER08eSv_g4PC8KCdhU_-Fyuxzbxzvqm6iF5LTS7Fg0qbg0XYwa1w5Xh8S6SZLHS2z5F8StpJl9evhrJTSxC5-I8Fce6baiduF1ZCrhZNlwHkpjP06HV-HOwff9JJQA6fX_mn_i3Qvh_PmbjBbiwUeVnI2ji7Zqaefi8ouqWWjZVcFbTWCI0Fgw8Nj9IryJxSXu-G8uUe6JRIhc7cvM-GYDkI3y87GAMvvlHIs2h0OGWBiU.BRLXInsZZCue_duh3uQldr-q634zY6BQzaiZ2tbL2Mo&dib_tag=se&hvadid=71468463064579&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-71468813391795%3Aloc-20&hydadcr=5621_13210470&keywords=vidas+secas&mcid=1f92a7c2651c3405a0ff7b8b2b5783eb&qid=1778778749&sr=8-4",
+      "destaque": false
+    },
+    {
+      "id": 3,
+      "categoria": "Filosofia",
+      "titulo": "A República",
+      "autor": "Platão",
+      "ano": -380,
+      "descricao": "Diálogo fundador do pensamento político ocidental, no qual Sócrates debate justiça, cidade ideal, educação e a natureza da alma.",
+      "link_ler": "https://ia902806.us.archive.org/0/items/ARepublicaPlatao/A%20Rep%C3%BAblica%2C%20Plat%C3%A3o_text.pdf",
+      "link_comprar": "https://www.amazon.com.br/rep%C3%BAblica-Plat%C3%A3o/dp/8581862535/ref=sr_1_3?adgrpid=1150090982347196&dib=eyJ2IjoiMSJ9.u4cTnT8L9WsZ-2Nf4DGqqzCpw3q36FMASDNuoK9MBgemUBZDMGJKYEFRx4izpZbxokm0lq7mXHe0z7_pcrTK6DKX0m_9BW5rY_-VjGc86a5rkUTXjC1G-u19SQgVVNY7IWUG3fiLC_GwmMlEelfC-lWEibqC1ADvoizht2IN7yR5MgFvux5WwLjwNT3TDUz0QCVFttVrkfY7qos7hcjM2mo8WJvcom_79JL7vmujWuI_xraOfxV4k_Iq8cZjwmqhgYTCORE2vNqva0jCUrpG5kNJuSYN6pZPDTY905Jryas.eeTmQGLtAN851ZGXtIuFIe9U7iNM9IC4c9uX4CltaDM&dib_tag=se&hvadid=71880854736635&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-71881417421077%3Aloc-20&hydadcr=29396_14612178&keywords=a+republica+plat%C3%A3o&mcid=c9ebac34f0d8334ca83a650b6b9d75b9&msclkid=7d4808b47f9d1cc6ef5762b27a3a9412&qid=1778779562&sr=8-3",
+      "destaque": true
+    },
+    {
+      "id": 4,
+      "categoria": "Teologia",
+      "titulo": "Confissões",
+      "autor": "Santo Agostinho",
+      "ano": 400,
+      "descricao": "Autobiografia espiritual que narra a conversão de Agostinho ao Cristianismo; obra inaugural da introspecção na literatura ocidental.",
+      "link_ler": "https://archive.org/details/confissoes-santo-agostinho",
+      "link_comprar": "https://www.amazon.com.br/Confiss%C3%B5es-Santo-Agostinho-Edi%C3%A7%C3%A3o-Almofadada/dp/6584956393/ref=sr_1_1?adgrpid=1137995250832113&dib=eyJ2IjoiMSJ9.EtLu6onPqQMBRHJ4NMYLTj5p3MjewFcOjr7k2BigNaZ4hhRVXZMBCNfZzkbUGn8HdgjWX_6xMD-V-LPYacn0au97Wx8fnmjouQqFMD3FwatC3gB2e7ZH9SC1Zb978KpDiBR9ld2PEWkXX08bE7tBNz8o7CjVhIddzlM8zsV5PSMimhGfJ-Me7X3ZLXsLfYY5UMXTHwD9MqAegw3K1lubyPDdIsa0v1i7pa69Od3iyXXdk5EHqIxvMwsKOeUXxuIX_fo1nkoBPIuohUzeahKkMVDJ9DCn-X28qqrW59mnNIM.1bUiBMR1vNCd6NnYIU8O0bjiUw3bwTD0kDqtRDJfaMo&dib_tag=se&hvadid=71124869250890&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-71125251709445%3Aloc-20&hydadcr=5727_13231148&keywords=confiss%C3%B5es+%E2%80%93+santo+agostinho&mcid=f241e483da3f3f9d9d13f5afd5a2602f&qid=1778779411&sr=8-1",
+      "destaque": false
+    },
+    {
+      "id": 5,
+      "categoria": "Teologia",
+      "titulo": "Imitação de Cristo",
+      "autor": "Tomás de Kempis",
+      "ano": 1418,
+      "descricao": "Guia prático de espiritualidade cristã, o livro mais lido após a Bíblia. Convida à renúncia do mundo e à busca da perfeição interior.",
+      "link_ler": "https://ia800809.us.archive.org/24/items/tomas-de-kempis-imitacao-de-cristo/Tom%C3%A1s%20de%20Kempis%20-%20Imita%C3%A7%C3%A3o%20de%20Cristo.pdf",
+      "link_comprar": "https://www.amazon.com.br/Imita%C3%A7%C3%A3o-Cristo-Edi%C3%A7%C3%A3o-luxo/dp/8594484305/ref=sr_1_2?adgrpid=1152289117059774&dib=eyJ2IjoiMSJ9.d-6Rw6RzcbFx14eljh405rwmxD2kNWNZJy2or9cuw52Jbjo5DmRdOIGuPNpHnWhFMJ0_M2yzqfEb_ETW_6fU6KIxwoLZEFSGiPPXBLEhcktliGrKuvJ0YtXq1g-Qq9oCBwFcDLgbGE-uJz304i8gmTuGDD7-KzuAxMhOdFTzmM5r3q0vHtYpNsneaN0cZDWuHJQEoAh44gc76JoREPiyj4YGsZUl6U1BK_9m7qA71XfnabwMuflQkjXv72G_wQpk3MSbYYu25jROhIeqa5LFygFGiuhgx7BeNqUt7twC4Wc.PWhTvhDWPWMsa9pimb_qhlF4zGqDq4FNZ6AaKW6eh-k&dib_tag=se&hvadid=72018221851277&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-72018741676168%3Aloc-20&hydadcr=5731_13231089&keywords=imita%C3%A7%C3%A3o+de+cristo+livro&mcid=ad069421e49f32159fa2af39543a8c95&qid=1778780462&sr=8-2",
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "categoria": "Filosofia",
+      "titulo": "Meditações",
+      "autor": "Marco Aurélio",
+      "ano": 180,
+      "descricao": "Reflexões pessoais do imperador romano sobre virtude, razão e serenidade diante da adversidade — manual essencial do pensamento estoico.",
+      "link_ler": "https://dn720003.ca.archive.org/0/items/ebooks-filosofia-portugues/Filosofia/Medita%C3%A7%C3%B5es%20de%20Marco%20Aur%C3%A9lio.pdf",
+      "link_comprar": "https://www.amazon.com.br/gp/aw/d/6584956334/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=da7a19fc2e370f7c326f228ef45e198d&hsa_cr_id=0&qid=1778780657&sr=1-2-9e67e56a-6f64-441f-a281-df67fc737124&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=RSLnV&content-id=amzn1.sym.28153920-e8af-4e55-ae3c-1905a4e32903%3Aamzn1.sym.28153920-e8af-4e55-ae3c-1905a4e32903&pf_rd_p=28153920-e8af-4e55-ae3c-1905a4e32903&pf_rd_r=FXRFKVBET8ED1N80T1ZY&pd_rd_wg=dkPgf&pd_rd_r=7f13f944-7bf9-48c4-b0e3-31787bf63b24",
+      "destaque": true
+    },
+    {
+      "id": 7,
+      "categoria": "Literatura Brasileira",
+      "titulo": "Grande Sertão: Veredas",
+      "autor": "João Guimarães Rosa",
+      "ano": 1956,
+      "descricao": "Monólogo épico de Riobaldo, um ex-jagunço que revisita sua vida no sertão mineiro. Linguagem inventiva que renovou a ficção brasileira.",
+      "link_ler": "https://ia902802.us.archive.org/27/items/joao-guimaraes-rosa-ficcao-com-joao-guimaraes-rosa/Grande%20Sertao_%20Veredas%20-%20Joao%20Guimaraes%20Rosa.pdf",
+      "link_comprar": "https://www.amazon.com.br/Grande-sert%C3%A3o-Veredas-Guimar%C3%A3es-Rosa/dp/8535931988/ref=sr_1_1?adgrpid=1153388356479279&dib=eyJ2IjoiMSJ9.VG7Di_JTmz4FJO1dI8_bFFF9zE13hJ8tLN76HgASA5bUKW_r1WosNzuoPafuAU3I5Dmx9KeyCSjtQn5CNQNRvN3IxFupMnjgbEQVpMjB7TQ2XuwJ0tuvvLmyP_BNz083r1xqt7FPIkPAPQxIZTVNLcbdvlp0SvMZfQBTyvX_saq5MgNzi3iC39zj-IA3HpiYnCxVGneWqrJa1xd6bVsaWOOGdgeMKAxYIVzCuO0dPVkMC5w1A2GPbrYUs8bhqrij8hIuZCN6S5PxXx7QsVh2B22T8sfU8Kjs1MdRYiCk5d4.hzHDxpqiGpNtEj3g4dSCftH0tKd8Yff_DFcNaFQFk-M&dib_tag=se&hvadid=72086938336722&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-72087289229667%3Aloc-20&hydadcr=5658_13210331&keywords=grande+sert%C3%A3o+veredas+livro&mcid=814cd4e9e14e3d3ca03496ff90f1b730&qid=1778780900&sr=8-1",
+      "destaque": false
+    },
+    {
+      "id": 8,
+      "categoria": "Religião",
+      "titulo": "O Sagrado e o Profano",
+      "autor": "Mircea Eliade",
+      "ano": 1957,
+      "descricao": "Estudo clássico das estruturas do fenômeno religioso, com análise do espaço e tempo sagrados, mitos e rituais nas diversas tradições.",
+      "link_ler": "https://ia801604.us.archive.org/19/items/teologiaefilosofiaarchive/O%20sagrado%20e%20o%20profano%20-%20Mircea%20Eliade.pdf",
+      "link_comprar": "https://www.amazon.com.br/sagrado-profano-Ess%C3%AAncia-das-religi%C3%B5es/dp/8546901902/ref=sr_1_1?adgrpid=1145691954668760&dib=eyJ2IjoiMSJ9.P-5LQj6vHsC1xvjPZJ1xlwMXDXJcMw03_NZHdyEsqf-2oKx50cLlUI3bP_In4TwWRXDi7YIK0-JApGRyzO9BYmaknnwBIj43OjCx7HfLYOmj-L5Lu4axaVOCpMNoiIX2tQ4fbBvU_xrzJ3Lmqmy0toUIReDbJK44kAqa6W53MCXQcnCwD5YGbA_W9hckNG-MEvUvvSuAA9YX76AoQT4Rn_0Qa2N3gdqAc7CodgYtDIM.J9POBiE7tsA-n9dkd4u_mmqfdohLSAPmsSLfYI77wDQ&dib_tag=se&hvadid=71605906202969&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-71606407578183%3Aloc-20&hydadcr=24580_13581571&keywords=o+sagrado+e+o+profano&mcid=abbcfbee44bb32b6ab2f8bc9561810a3&qid=1778781086&s=books&sr=1-1",
+      "destaque": false
+    },
+    {
+      "id": 9,
+      "categoria": "Filosofia",
+      "titulo": "Ética a Nicômaco",
+      "autor": "Aristóteles",
+      "ano": -350,
+      "descricao": "Tratado sobre a felicidade, virtude e vida boa segundo Aristóteles. Fundamento da ética ocidental e leitura obrigatória em filosofia moral.",
+      "link_ler": "https://etica.uazuay.edu.ec/sites/etica.uazuay.edu.ec/files/public/%C3%89tica-a-Nic%C3%B4maco.pdf",
+      "link_comprar": "https://www.amazon.com.br/%C3%89tica-Nic%C3%B4maco-Cole%C3%A7%C3%A3o-Obras-Completas/dp/8572838813/ref=sr_1_1_sspa?adgrpid=1151189342651677&dib=eyJ2IjoiMSJ9.q9CZvwuQcKF6lzuCzenUah1TsQ3cmbPCSG0LHoFnQLk8mbdsFUJF6XG6oDYM0tQdSFfqauaCTMRrtXPKIrmuIK2-_281dFGihaS9ZoH8ZTzWboOlpNhXwsIg73eQq3D43e_utBrplMcJmcgQY56aZYRjeegZ6DZ4hy8CW9EQVmh5qrt6lEuSeHn03Io_KcRMxKgRXSf9tKbInfPBk_3_ocVUBW_dfpI6hZcexG5S21McwC1RE3VNow1_tOzdvbcd4r2qQ2wfxEMPhGNN18Sws4PG3HTNshIz9EVlwTw7YNQ.eRsuIBhNmup4YCLTMy5-2KGR4OVcQXAOGscdzszK220&dib_tag=se&hvadid=71949499609330&hvbmt=be&hvdev=c&hvlocphy=147252&hvnetw=o&hvqmt=e&hvtargid=kwd-71949855314813%3Aloc-20&hydadcr=5626_13210408&keywords=%C3%A9tica+a+nic%C3%B3maco&mcid=6d19e707d5e43e289e903119c801020b&qid=1778781234&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+      "destaque": false
+    },
+    {
+      "id": 10,
+      "categoria": "Religião",
+      "titulo": "O Peregrino",
+      "autor": "John Bunyan",
+      "ano": 1678,
+      "descricao": "Alegoria clássica da jornada espiritual cristã. Narra a caminhada do personagem Cristão da Cidade da Destruição até a Cidade Celestial, enfrentando tentações e tribulações pelo caminho.",
+      "link_ler": "https://cavcomunidade.wordpress.com/wp-content/uploads/2017/10/o-peregrino-john-bunyan.pdf",
+      "link_comprar": "https://www.amazon.com.br/Peregrino-colorida-ilustrada-cl%C3%A1ssicos-literatura/dp/1646410866/ref=sr_1_1?adgrpid=76493049330&dib=eyJ2IjoiMSJ9.A6YmA4lfw1prHxuMK4SGckDFtU6RFWX_FxQPj4OlIUOw1ZveIXYHh195i7ZsH2bfjRd1FPwGLI-ioOuqA0AUENbX25cG2HKH2qxMRiny9O4Xx_5-k31SMS0mnCdlhHg_lbLfcJ2KJ6nm1X3iu9AH2A.SdH4GPW1mZ2oHmRjWVuDxtCSKkRlAlU_dXp5OqXI7QI&dib_tag=se&hvadid=595818708718&hvdev=c&hvexpln=0&hvlocphy=1032140&hvnetw=g&hvocijid=17143464366551255838--&hvqmt=e&hvrand=17143464366551255838&hvtargid=kwd-826666076875&hydadcr=22774_13519339&keywords=o+peregrino+comprar&mcid=8589c4dbde67397b8c64c2483ea718ce&qid=1780701477&sr=8-1",
+      "destaque": true
+    },
+    {
+      "id": 11,
+      "categoria": "Religião",
+      "titulo": "Cristianismo Puro e Simples",
+      "autor": "C. S. Lewis",
+      "ano": 1952,
+      "descricao": "Exposição acessível e racional dos fundamentos da fé cristã, originada em palestras de rádio durante a Segunda Guerra. Uma das apologéticas mais influentes do século XX.",
+      "link_ler": "https://sites-files.us-east-1.linodeobjects.com/elivros.digital/2023/03/cristianismo-puro-e-simples-c-s-lewis-augusto-magalhaes.pdf",
+      "link_comprar": "https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777/ref=sr_1_1?adgrpid=105437168365&dib=eyJ2IjoiMSJ9.AqZ0hlLztgaZgHUbNcvtUFEu721q56rRA-9eJuOKbkYBPO0gqELHVWlB5YzqHSH8J3R0sVI0xGjsBrOlEQaAHJu5iiaEe3YZJu3uFQoE8JXmsHH0pp5n-onu_kaECv6ul54T00GaAVC2uAWfL9GX6a3PYW6TRerendAFJjF9J0E.cNLGgm9v6qPqeLYATeZp-HUlNdgLx00RAE64jIWwJnc&dib_tag=se&hvadid=595773259395&hvdev=c&hvexpln=0&hvlocphy=1032140&hvnetw=g&hvocijid=14622283270488773018--&hvqmt=e&hvrand=14622283270488773018&hvtargid=kwd-418766935898&hydadcr=22832_13519352&keywords=cristianismo+puro+e+simples+comprar&mcid=f87b178d8de6378fa454ca1c5e2faa38&qid=1780701615&sr=8-1",
+      "destaque": false
+    },
+    {
+      "id": 12,
+      "categoria": "Religião",
+      "titulo": "O Poder da Esposa que Ora",
+      "autor": "Stormie Omartian",
+      "ano": 1997,
+      "descricao": "Guia prático de oração voltado ao fortalecimento do casamento sob a perspectiva cristã. Best-seller evangélico que aborda diferentes dimensões da vida conjugal através da intercessão.",
+      "link_ler": "https://www.mundocristao.com.br/wp-content/uploads/2022/04/O-poder-da-esposa-que-ora-Capa-dura-Ed.-especial.pdf?srsltid=AfmBOorERjXgu5JILq9vLhFtKO9za5KvTTgVKAjTcc4IDDhWi6tDv0XD",
+      "link_comprar": "https://www.amazon.com.br/poder-esposa-que-ora-brochura/dp/8573251786/ref=sr_1_2?adgrpid=98752745737&dib=eyJ2IjoiMSJ9.v2j7zXu08kpbytfyqIGefrIKnbU2qYaRLM_3ea4g6HT42Vqk4oebV5DHPKfR2m_OOgLDVJj1-qR-6PbPEeMxFMQFbqGEnsHOlvZmKMTgFK60r-hZfZeOxW17vfLHZsYvUuGVtdl-6JXA5q78fSOyClsQgVz-yv1K45dHaeJY_2c2EbrQHgjamNHu6x9eT7MC9SO3j7a8UIXAp5wjtNoz-usW-_nWNchWAXXY2Kah6G304zq7m5HGrh__wGq1zksfCQthkAo_I34xtJQJa-G43OoVVNS98qL9Gdih30Cb6rg.XtRPTrx4-JnixwOjqMiORzWWxjiRlXIPrfE6EToL4OU&dib_tag=se&hvadid=595818604939&hvdev=c&hvexpln=0&hvlocphy=1032140&hvnetw=g&hvocijid=10479782217842825732--&hvqmt=e&hvrand=10479782217842825732&hvtargid=kwd-537237553652&hydadcr=22799_13519343&keywords=poder+da+esposa+que+ora&mcid=d0ab2104a7e933bc85cc8695ebb40fec&qid=1780701701&sr=8-2",
+      "destaque": false
+    },
+    {
+      "id": 13,
+      "categoria": "Religião",
+      "titulo": "Bom Dia, Espírito Santo",
+      "autor": "Benny Hinn",
+      "ano": 1990,
+      "descricao": "Convite à intimidade com o Espírito Santo no cotidiano da vida cristã. Uma das obras mais lidas no meio evangélico sobre a presença e a ação do Espírito de Deus.",
+      "link_ler": "https://drive.google.com/file/d/0B4LSj_eT0KD4RVZnal80Z3plODg/view?pli=1&resourcekey=0-7N5h-bO5WxGb1M5ynjDvBQ",
+      "link_comprar": "https://www.amazon.com.br/Bom-Esp%C3%ADrito-Santo-Benny-Hinn/dp/8578602951/ref=asc_df_8578602951?mcid=64e743df23ed3bab9c1631dab9a86228&tag=googleshopp00-20&linkCode=df0&hvadid=709857900207&hvpos=&hvnetw=g&hvrand=17006074427357932208&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1032140&hvtargid=pla-626043941971&psc=1&hvocijid=17006074427357932208-8578602951-&hvexpln=0&language=pt_BR",
+      "destaque": false
+    },
+    {
+      "id": 14,
+      "categoria": "Religião",
+      "titulo": "Bíblia Sagrada",
+      "autor": "Diversos autores",
+      "ano": null,
+      "descricao": "O livro mais lido da história da humanidade. Coletânea de textos sagrados que fundamentam a fé cristã, reunindo o Antigo e o Novo Testamento em narrativas, poesias, profecias e epístolas.",
+      "link_ler": "https://www.bible.com/pt",
+      "link_comprar": "https://www.amazon.com.br/B%C3%ADblia-Sagrada-Pastoral-Paulus-Editora/dp/8534912572/ref=asc_df_8534912572?mcid=2d461baa627c32329ee2d84cf6cb144a&tag=googleshopp00-20&linkCode=df0&hvadid=709883381689&hvpos=&hvnetw=g&hvrand=7110130113294059997&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1032140&hvtargid=pla-306167057482&psc=1&hvocijid=7110130113294059997-8534912572-&hvexpln=0&language=pt_BR",
+      "destaque": true
+    }
+  ]
+}
